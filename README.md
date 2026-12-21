@@ -1,5 +1,7 @@
 # lao_hu_ji
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 10 臂老虎机（Multi-Armed Bandit）$\varepsilon$-greedy 实验代码，对比**平稳环境（样本均值更新）**与**非平稳环境（固定步长更新）**下的累积奖励与平均胜率变化。
 
 ## 文件说明
